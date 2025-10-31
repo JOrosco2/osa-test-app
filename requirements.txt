@@ -1,0 +1,2 @@
+santec-lab-instruments @ git+https://github.com/JOrosco2/santec-lab-instruments
+osa-plugins @ git+https://github.com/JOrosco2/osa-plugins
